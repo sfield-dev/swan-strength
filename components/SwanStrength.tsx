@@ -40,7 +40,7 @@ const SEED_1RMS = {
   "Cable Rear Delt Fly":        { value: 12.5,  seeded: true },
 };
 // Add date to all seeds
-Object.keys(SEED_1RMS).forEach(k => { SEED_1RMS[k].date = new Date().toISOString(); });
+Object.keys(SEED_1RMS).forEach(k => { (SEED_1RMS as any)[k].date = new Date().toISOString(); });
 
 // ─── STORAGE ─────────────────────────────────────────────────
 const DB_KEY = "swan_strength_v2";
